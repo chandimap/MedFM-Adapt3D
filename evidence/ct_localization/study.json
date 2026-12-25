@@ -1,0 +1,619 @@
+{
+  "fixed_k5_hd95": {
+    "center": {
+      "conditional_macro_mm": 4.25899594,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 4.25899594,
+      "undefined_marks": 0
+    },
+    "hu_center": {
+      "conditional_macro_mm": 4.19203748,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 4.19203748,
+      "undefined_marks": 0
+    },
+    "random": {
+      "conditional_macro_mm": 6.45677531,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 6.45677531,
+      "undefined_marks": 0
+    },
+    "random_center": {
+      "conditional_macro_mm": 3.93224586,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 3.93224586,
+      "undefined_marks": 0
+    },
+    "suprem": {
+      "conditional_macro_mm": 8.97400484,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 8.97400484,
+      "undefined_marks": 0
+    },
+    "suprem_center": {
+      "conditional_macro_mm": 3.76530452,
+      "fully_defined_patients": 22,
+      "patient_macro_mm": 3.76530452,
+      "undefined_marks": 0
+    }
+  },
+  "location_stress": {
+    "calibration": {
+      "change_in_dice": -0.04028695,
+      "clean_mean_dice": 0.53397406,
+      "offset_mean_dice": 0.49368711,
+      "patients_lower": 7
+    },
+    "pooled": {
+      "change_in_dice": -0.05075583,
+      "clean_mean_dice": 0.55688706,
+      "offset_mean_dice": 0.50613123,
+      "patients_lower": 22
+    },
+    "siemens": {
+      "change_in_dice": -0.05425435,
+      "clean_mean_dice": 0.51170792,
+      "offset_mean_dice": 0.45745358,
+      "patients_lower": 11
+    },
+    "toshiba": {
+      "change_in_dice": -0.04725731,
+      "clean_mean_dice": 0.6020662,
+      "offset_mean_dice": 0.55480889,
+      "patients_lower": 11
+    }
+  },
+  "loss_units_1e4": {
+    "calibration": [
+      [
+        1896,
+        2246,
+        2406,
+        2460,
+        2519,
+        2614,
+        2644
+      ],
+      [
+        2996,
+        2549,
+        2818,
+        3339,
+        3646,
+        3869,
+        4374
+      ],
+      [
+        3435,
+        4024,
+        4074,
+        4080,
+        4211,
+        4211,
+        4255
+      ],
+      [
+        3580,
+        3881,
+        4005,
+        4029,
+        4168,
+        4181,
+        4199
+      ],
+      [
+        4416,
+        4755,
+        4757,
+        4934,
+        4998,
+        5036,
+        5083
+      ],
+      [
+        5278,
+        5580,
+        5673,
+        5721,
+        5748,
+        5811,
+        5882
+      ],
+      [
+        7303,
+        6753,
+        6831,
+        7178,
+        7522,
+        7833,
+        7905
+      ],
+      [
+        8379,
+        8122,
+        8281,
+        8319,
+        8379,
+        8538,
+        8591
+      ]
+    ],
+    "siemens": [
+      [
+        2154,
+        2434,
+        2499,
+        2729,
+        2735,
+        2743,
+        2834
+      ],
+      [
+        3280,
+        3294,
+        3580,
+        3904,
+        4073,
+        4124,
+        4275
+      ],
+      [
+        4087,
+        4540,
+        4661,
+        4835,
+        4966,
+        5216,
+        5224
+      ],
+      [
+        4248,
+        4971,
+        5025,
+        5059,
+        5090,
+        5210,
+        5382
+      ],
+      [
+        4266,
+        4547,
+        4561,
+        4786,
+        4800,
+        5019,
+        5243
+      ],
+      [
+        4447,
+        4809,
+        4966,
+        5001,
+        5046,
+        5058,
+        5152
+      ],
+      [
+        4477,
+        4797,
+        4829,
+        4991,
+        5154,
+        5229,
+        5337
+      ],
+      [
+        5078,
+        5655,
+        5670,
+        5719,
+        5760,
+        5826,
+        5865
+      ],
+      [
+        6480,
+        6509,
+        6835,
+        6953,
+        7017,
+        7025,
+        7230
+      ],
+      [
+        7055,
+        6667,
+        7150,
+        7413,
+        7473,
+        7698,
+        7862
+      ],
+      [
+        8140,
+        7870,
+        8004,
+        8135,
+        8185,
+        8405,
+        8424
+      ]
+    ],
+    "toshiba": [
+      [
+        1748,
+        2572,
+        2696,
+        2734,
+        2738,
+        2769,
+        3047
+      ],
+      [
+        1926,
+        2457,
+        2460,
+        2586,
+        2737,
+        2758,
+        2926
+      ],
+      [
+        2189,
+        2620,
+        2647,
+        2680,
+        2839,
+        2889,
+        2938
+      ],
+      [
+        3152,
+        3529,
+        3653,
+        3696,
+        3937,
+        4014,
+        4307
+      ],
+      [
+        3231,
+        3539,
+        3618,
+        3693,
+        3701,
+        3988,
+        4037
+      ],
+      [
+        3301,
+        3736,
+        3796,
+        3801,
+        3806,
+        3834,
+        3881
+      ],
+      [
+        4139,
+        4229,
+        4289,
+        4443,
+        4532,
+        4571,
+        4571
+      ],
+      [
+        5160,
+        5104,
+        5262,
+        5305,
+        5364,
+        5511,
+        5548
+      ],
+      [
+        5243,
+        5448,
+        5462,
+        5617,
+        5660,
+        5717,
+        5747
+      ],
+      [
+        6323,
+        6388,
+        6423,
+        6431,
+        6490,
+        6529,
+        6617
+      ],
+      [
+        7362,
+        7061,
+        7136,
+        7506,
+        7524,
+        7790,
+        7892
+      ]
+    ]
+  },
+  "marks_extending_outside_window": 10,
+  "outside_reference_voxels": 27202,
+  "post_hoc_checks": {
+    "k5_by_rotation": {
+      "center": [
+        0.43459817,
+        0.43179605,
+        0.45106971,
+        0.46063427,
+        0.44906649,
+        0.46616147,
+        0.47803449,
+        0.45106971,
+        0.4437368,
+        0.45379125
+      ],
+      "hu_center": [
+        0.52711074,
+        0.51440668,
+        0.5367613,
+        0.54983973,
+        0.53397164,
+        0.5507394,
+        0.56222743,
+        0.54756356,
+        0.53042423,
+        0.54867561
+      ],
+      "random": [
+        0.47809059,
+        0.48527497,
+        0.49939595,
+        0.50360923,
+        0.50984068,
+        0.4811934,
+        0.40299928,
+        0.48050975,
+        0.4700537,
+        0.47133898
+      ],
+      "random_center": [
+        0.5094783,
+        0.50096471,
+        0.52002625,
+        0.54755366,
+        0.54148552,
+        0.53953795,
+        0.53159441,
+        0.53223253,
+        0.5284909,
+        0.53299281
+      ],
+      "suprem": [
+        0.45686311,
+        0.45497502,
+        0.45430408,
+        0.44536114,
+        0.4518281,
+        0.42536107,
+        0.43340934,
+        0.43844201,
+        0.44297419,
+        0.44577428
+      ],
+      "suprem_center": [
+        0.55688706,
+        0.55456121,
+        0.5680284,
+        0.57978977,
+        0.57271904,
+        0.58918127,
+        0.59565904,
+        0.58755861,
+        0.57198566,
+        0.57656527
+      ]
+    },
+    "leave_one_patient_out_range": [
+      0.03798028,
+      0.05064334
+    ],
+    "median_patient_delta": 0.03705381,
+    "paired_delta_by_rotation": [
+      0.04740877,
+      0.0535965,
+      0.04800215,
+      0.03223612,
+      0.03123352,
+      0.04964332,
+      0.06406463,
+      0.05532608,
+      0.04349476,
+      0.04357245
+    ],
+    "scope": "Post hoc sensitivity to support choice and individual validation patients"
+  },
+  "primary_paired_dice": {
+    "siemens": [
+      -0.0326378885,
+      -0.0316902756,
+      -0.0141951031,
+      0.0235174794,
+      0.0392012029,
+      0.0413410006,
+      0.0544449349,
+      0.0589145527,
+      0.0701741124,
+      0.0914332237,
+      0.2332863162
+    ],
+    "toshiba": [
+      -0.0206923902,
+      -0.0190160659,
+      -0.0149016227,
+      -0.0110752336,
+      -0.0086511525,
+      0.0169061956,
+      0.0349064191,
+      0.0705939325,
+      0.1223619736,
+      0.1512735805,
+      0.1753770587
+    ]
+  },
+  "reference_size_mm3": {
+    "at_most_150": {
+      "dice_k5": {
+        "center": 0.18819096,
+        "hu_center": 0.25276538,
+        "random": 0.17460946,
+        "random_center": 0.29661044,
+        "suprem": 0.15068712,
+        "suprem_center": 0.34938054
+      },
+      "marks": 64,
+      "patients": 12
+    },
+    "over_150": {
+      "dice_k5": {
+        "center": 0.51346966,
+        "hu_center": 0.6112306,
+        "random": 0.5453961,
+        "random_center": 0.59353716,
+        "suprem": 0.48858275,
+        "suprem_center": 0.62777995
+      },
+      "marks": 113,
+      "patients": 22
+    }
+  },
+  "run": {
+    "annotation_archive_sha256": "644557a3aa305602609c718b0cae33a93be762e8901a80bcd9df735b0ec6ab90",
+    "catalog_sha256": "f83ee343f229240226e6e554a2a4ce9a73a414b88cb6ee0cbddc2eef4cf968e0",
+    "checkpoint_sha256": "2db81dc05cd9ea7234ca75e921e53e32b8716dc4cba88a6710742bfc282589a3",
+    "counts_by_status": {
+      "SIEMENS": {
+        "LIDCContourError": 3,
+        "eligible": 29
+      },
+      "TOSHIBA": {
+        "LIDCContourError": 1,
+        "eligible": 11
+      }
+    },
+    "design_sha256": "f3ed53d875d34ed3f6d3acd52d6b6f07d42022ebabea58ec469c3fb1a7f46cdb",
+    "environment": {
+      "device": "cpu",
+      "monai": "1.6.0",
+      "numpy": "2.5.5",
+      "python": "3.12.16",
+      "simpleitk": "2.5.6",
+      "torch": "2.13.0+cpu",
+      "torch_threads": 2
+    },
+    "fit_count": 126,
+    "fixed_heads_sha256": "b899c10bc7c0991e754e49bfd7afd8cec46c5dd4e67b0cad034753e9f2414694",
+    "frozen_encoder_parameters": 4399344,
+    "frozen_encoders": {
+      "random": "653ef804271d875bdb3170f3d6481796bf8fd0bf6717fdbff87f074c21f3c2b6",
+      "suprem": "334343192f91d8f7be5282c5c25e713b42973a9127bdf5e46b1dbe614adb9d00"
+    },
+    "groups": {
+      "calibration": {
+        "marks": 93,
+        "max_centroid_shift_mm": 0.2921025457362826,
+        "min_crop_retention": 1.0,
+        "patients": 8,
+        "reader_sessions_with_marks": 29,
+        "slice_spacing_range_mm": [
+          3.0,
+          5.0
+        ]
+      },
+      "siemens": {
+        "marks": 103,
+        "max_centroid_shift_mm": 0.3178233612279692,
+        "min_crop_retention": 1.0,
+        "patients": 11,
+        "reader_sessions_with_marks": 42,
+        "slice_spacing_range_mm": [
+          1.7999999999999545,
+          3.0
+        ]
+      },
+      "support": {
+        "marks": 90,
+        "max_centroid_shift_mm": 0.31838336976751275,
+        "min_crop_retention": 1.0,
+        "patients": 10,
+        "reader_sessions_with_marks": 34,
+        "slice_spacing_range_mm": [
+          3.0,
+          5.0
+        ]
+      },
+      "toshiba": {
+        "marks": 74,
+        "max_centroid_shift_mm": 0.25683014661165665,
+        "min_crop_retention": 1.0,
+        "patients": 11,
+        "reader_sessions_with_marks": 43,
+        "slice_spacing_range_mm": [
+          2.0,
+          3.0
+        ]
+      }
+    },
+    "image_and_mask_fingerprint": "c32134c186bc5d3ff821019c18cdfb3a22c5a1cfe9379cfbd547bcdbfa438d0f",
+    "largest_projection_error": 4.291534423828125e-06,
+    "largest_solve_residual": 7.008282842946301e-16,
+    "partition_fingerprint": "4667e0b61d0e4b2d44def8fe36e240f96a79fb6a2fc13aeb6a7a17b1a3dcd756",
+    "pretraining_overlap": "NOT_ESTABLISHED",
+    "source_package": "daf3e7b84223049414821e472992ebba43517f51860a091c1c7e85973c8061ba",
+    "source_series_fingerprint": "b3685345880f90783ea7f3ed6a24c340b78779af8afc7e1608e6b48ec4935e80",
+    "study": "Exploratory LIDC-IDRI reader-specific localization. No clinical deployment.",
+    "support_marks_per_fit": {
+      "1": [
+        18,
+        4,
+        21,
+        4,
+        4,
+        15,
+        2,
+        7,
+        2,
+        13
+      ],
+      "10": [
+        90
+      ],
+      "5": [
+        51,
+        48,
+        46,
+        32,
+        30,
+        39,
+        42,
+        44,
+        58,
+        60
+      ]
+    },
+    "test_access": false,
+    "trainable_parameters": {
+      "center": 4,
+      "hu_center": 5,
+      "random": 241,
+      "random_center": 244,
+      "suprem": 241,
+      "suprem_center": 244
+    }
+  },
+  "validation_reference_voxels": 192997
+}

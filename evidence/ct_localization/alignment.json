@@ -1,0 +1,8 @@
+{
+  "cases": 3,
+  "marks": 11,
+  "mask_disagreements": 0,
+  "maximum_normalized_ct_error": 0.0,
+  "scope": "Selected engineering checks only. No model outcomes compared.",
+  "voxel_positions": 3020875
+}
