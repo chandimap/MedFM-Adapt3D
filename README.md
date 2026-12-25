@@ -64,9 +64,9 @@ sufficient. Comparisons with different architectures or trainability cannot
 attribute performance differences solely to pretraining. No real LIDC
 baseline performance has been measured in the supplied verification environment.
 
-Raw medical images, generated manifests, caches, model weights, and experiment
-outputs are intentionally excluded from Git. Tests and validation scripts use
-synthetic data and make no claim of clinical performance.
+Raw medical images, generated manifests, caches, model weights and private
+runs stay local. Published summaries and synthetic fixtures support
+reproducibility checks.
 
 ## Audited Frozen Representation
 
@@ -101,18 +101,43 @@ prespecified optimization-adequacy comparison rule. The evidence supports
 correct task-parameter adaptation and leaves a performance advantage unresolved.
 [Methods, clinical diagnostics, original runs and reproduction commands](docs/research_evidence.md)
 
+## Label efficiency with a supplied nodule location
+
+How much does a pretrained encoder add when a reader supplies the nodule
+center? We compared six probes on 40 additional LIDC-IDRI patients. Ten
+formed a training pool, eight supplied alarm calibration, and 22 supplied
+development validation. The study fitted 126 probes across three label budgets.
+
+With five labeled patients and explicit location features, mean validation
+Dice was **0.5753 with SuPreM and 0.5284 with a matched random encoder**.
+The paired difference was +0.0469 (95% patient bootstrap interval +0.0190
+to +0.0777). CT intensity and location alone reached 0.5402. Without
+explicit distance features the random encoder scored higher at this budget.
+All probes received a reader-centered crop. This limits inference to
+segmentation of known candidates.
+
+Shifting the location features by 3 mm reduced mean Dice by 0.0508 for
+one fixed fit. A separate simulation using the measured losses found
+frequent missed changes under a fixed alarm rule. The study uses internal
+validation and simulated time. Clinical monitoring remains unevaluated.
+
+[Results and reproduction](docs/ct_localization.md) ·
+[Study design](docs/ct_localization_protocol.md) ·
+[Validation scores](evidence/ct_localization/validation.csv)
+
 ## Development Checks
 
 ```bash
 python -m pytest
 ruff check .
-python -m compileall -q src scripts tests
+python -m compileall -q src scripts tests experiments/ct_localization
 python scripts/validate_research_contract.py
 python scripts/validate_preprocessing_contract.py
 python scripts/validate_random_baseline_contract.py
 python scripts/smoke_random_baseline.py
 python scripts/validate_frozen_representation_contract.py
 python scripts/validate_feature_evidence.py
+python experiments/ct_localization/replay.py
 ```
 
 ## Licence and Use Restrictions

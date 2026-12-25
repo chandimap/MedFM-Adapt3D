@@ -8,4 +8,6 @@ recursive-include scripts *.py
 recursive-include tests *.py
 recursive-include evidence/frozen_representation *.json
 recursive-include evidence/feature_adaptation *.json
+recursive-include experiments/ct_localization *.py
+recursive-include evidence/ct_localization *.json *.csv *.png
 global-exclude *.py[cod]

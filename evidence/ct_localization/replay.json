@@ -1,0 +1,240 @@
+{
+  "primary": {
+    "equal": 0,
+    "higher": 14,
+    "lower": 8,
+    "mean_difference": 0.04685783,
+    "patients": 22,
+    "percentile_95": [
+      0.01896574,
+      0.07768409
+    ],
+    "resamples": 10000,
+    "seed": 818
+  },
+  "synthetic_temporal": {
+    "arrivals": 180,
+    "evaluation": {
+      "siemens": {
+        "all": {
+          "offset_100": {
+            "after_change": 1764,
+            "any_alarm": 1793,
+            "conditional_p_by": {
+              "120": 0.176913,
+              "30": 0.025975,
+              "60": 0.079129
+            },
+            "eligible": 9971,
+            "median_arrivals": null,
+            "no_alarm": 8207,
+            "paired_excess_vs_stable": 0.169893,
+            "paired_mc_se": 0.003761,
+            "post_hoc_mean_arrivals_capped_at_120": 110.4643,
+            "prefix_alarms": 29
+          },
+          "offset_50": {
+            "after_change": 391,
+            "any_alarm": 420,
+            "conditional_p_by": {
+              "120": 0.039214,
+              "30": 0.005917,
+              "60": 0.016448
+            },
+            "eligible": 9971,
+            "median_arrivals": null,
+            "no_alarm": 9580,
+            "paired_excess_vs_stable": 0.032193,
+            "paired_mc_se": 0.001768,
+            "post_hoc_mean_arrivals_capped_at_120": 117.9322,
+            "prefix_alarms": 29
+          },
+          "stable": {
+            "after_change": 70,
+            "any_alarm": 99,
+            "conditional_p_by": {
+              "120": 0.00702,
+              "30": 0.001304,
+              "60": 0.002908
+            },
+            "eligible": 9971,
+            "median_arrivals": null,
+            "no_alarm": 9901,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 119.6223,
+            "prefix_alarms": 29
+          }
+        },
+        "quarter": {
+          "offset_100": {
+            "after_change": 850,
+            "any_alarm": 870,
+            "conditional_p_by": {
+              "120": 0.08517,
+              "30": 0.008617,
+              "60": 0.027555
+            },
+            "eligible": 9980,
+            "median_arrivals": null,
+            "no_alarm": 9130,
+            "paired_excess_vs_stable": 0.074248,
+            "paired_mc_se": 0.002625,
+            "post_hoc_mean_arrivals_capped_at_120": 116.1147,
+            "prefix_alarms": 20
+          },
+          "offset_50": {
+            "after_change": 301,
+            "any_alarm": 321,
+            "conditional_p_by": {
+              "120": 0.03016,
+              "30": 0.004409,
+              "60": 0.011423
+            },
+            "eligible": 9980,
+            "median_arrivals": null,
+            "no_alarm": 9679,
+            "paired_excess_vs_stable": 0.019238,
+            "paired_mc_se": 0.001382,
+            "post_hoc_mean_arrivals_capped_at_120": 118.486,
+            "prefix_alarms": 20
+          },
+          "stable": {
+            "after_change": 109,
+            "any_alarm": 129,
+            "conditional_p_by": {
+              "120": 0.010922,
+              "30": 0.002405,
+              "60": 0.005411
+            },
+            "eligible": 9980,
+            "median_arrivals": null,
+            "no_alarm": 9871,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 119.3859,
+            "prefix_alarms": 20
+          }
+        }
+      },
+      "toshiba": {
+        "all": {
+          "offset_100": {
+            "after_change": 0,
+            "any_alarm": 0,
+            "conditional_p_by": {
+              "120": 0.0,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 10000,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 120.0,
+            "prefix_alarms": 0
+          },
+          "offset_50": {
+            "after_change": 0,
+            "any_alarm": 0,
+            "conditional_p_by": {
+              "120": 0.0,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 10000,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 120.0,
+            "prefix_alarms": 0
+          },
+          "stable": {
+            "after_change": 0,
+            "any_alarm": 0,
+            "conditional_p_by": {
+              "120": 0.0,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 10000,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 120.0,
+            "prefix_alarms": 0
+          }
+        },
+        "quarter": {
+          "offset_100": {
+            "after_change": 1,
+            "any_alarm": 1,
+            "conditional_p_by": {
+              "120": 0.0001,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 9999,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 119.9973,
+            "prefix_alarms": 0
+          },
+          "offset_50": {
+            "after_change": 1,
+            "any_alarm": 1,
+            "conditional_p_by": {
+              "120": 0.0001,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 9999,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 119.9973,
+            "prefix_alarms": 0
+          },
+          "stable": {
+            "after_change": 1,
+            "any_alarm": 1,
+            "conditional_p_by": {
+              "120": 0.0001,
+              "30": 0.0,
+              "60": 0.0
+            },
+            "eligible": 10000,
+            "median_arrivals": null,
+            "no_alarm": 9999,
+            "paired_excess_vs_stable": 0.0,
+            "paired_mc_se": 0.0,
+            "post_hoc_mean_arrivals_capped_at_120": 119.9973,
+            "prefix_alarms": 0
+          }
+        }
+      }
+    },
+    "limits": {
+      "all": {
+        "calibration_crossings": 496,
+        "k": 5696,
+        "limit": 14368
+      },
+      "quarter": {
+        "calibration_crossings": 500,
+        "k": 5696,
+        "limit": 11155
+      }
+    },
+    "nominal_p_any_stable": 0.05,
+    "setting": "Simulated order, review and location errors on empirical CT losses",
+    "stable_prefix": 60,
+    "streams": 10000
+  }
+}
